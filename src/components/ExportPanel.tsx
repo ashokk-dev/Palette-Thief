@@ -146,7 +146,7 @@ export default function ExportPanel({ colors }: ExportPanelProps) {
             </div>
           ) : (
             <div className="relative group">
-              <pre className="font-mono text-sm text-zinc-300 overflow-x-auto p-4 rounded-lg bg-black/50 ring-1 ring-white/5">
+              <pre className="font-mono text-sm text-zinc-300 overflow-x-auto p-4 rounded-lg bg-black/50 ring-1 ring-white/5 select-text">
                 <code>{getActiveCode()}</code>
               </pre>
               <button 

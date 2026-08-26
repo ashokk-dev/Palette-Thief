@@ -16,9 +16,9 @@ export default function PaletteDisplay({ colors }: PaletteDisplayProps) {
   };
 
   const getWcagBadge = (contrast: number) => {
-    if (contrast >= 7) return <span className="bg-green-500/10 text-green-400 border border-green-500/20 px-2 py-0.5 rounded text-[10px] font-bold">AAA</span>;
-    if (contrast >= 4.5) return <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded text-[10px] font-bold">AA</span>;
-    return <span className="bg-red-500/10 text-red-400 border border-red-500/20 px-2 py-0.5 rounded text-[10px] font-bold">FAIL</span>;
+    if (contrast >= 7) return <span className="bg-green-500/10 text-green-400 border border-green-500/20 px-2 py-0.5 rounded text-[10px] font-bold select-text">AAA</span>;
+    if (contrast >= 4.5) return <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded text-[10px] font-bold select-text">AA</span>;
+    return <span className="bg-red-500/10 text-red-400 border border-red-500/20 px-2 py-0.5 rounded text-[10px] font-bold select-text">FAIL</span>;
   };
 
   if (!colors || colors.length === 0) return null;
@@ -53,21 +53,21 @@ export default function PaletteDisplay({ colors }: PaletteDisplayProps) {
             {/* Details */}
             <div className="p-4">
               <div className="flex justify-between items-center mb-1">
-                <span className="font-mono font-bold text-zinc-100 text-sm tracking-wide">{color.hex}</span>
+                <span className="font-mono font-bold text-zinc-100 text-sm tracking-wide select-text">{color.hex}</span>
               </div>
-              <div className="font-mono text-zinc-500 text-[11px] mb-4">
+              <div className="font-mono text-zinc-500 text-[11px] mb-4 select-text">
                 rgb({color.rgb.r}, {color.rgb.g}, {color.rgb.b})
               </div>
               
               <div className="space-y-2">
-                <div className="flex justify-between items-center text-xs">
+                <div className="flex justify-between items-center text-xs select-text">
                   <span className="text-zinc-400 flex items-center gap-1.5">
                     <div className="w-3 h-3 rounded-sm bg-white border border-zinc-700"></div>
                     on White
                   </span>
                   {getWcagBadge(color.contrastWhite)}
                 </div>
-                <div className="flex justify-between items-center text-xs">
+                <div className="flex justify-between items-center text-xs select-text">
                   <span className="text-zinc-400 flex items-center gap-1.5">
                     <div className="w-3 h-3 rounded-sm bg-black border border-zinc-700"></div>
                     on Black
