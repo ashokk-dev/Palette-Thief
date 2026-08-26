@@ -1,0 +1,6 @@
+{
+  "name": "Palette Thief",
+  "description": "Instant UI & Brand Color/CSS Extractor for designers and developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
