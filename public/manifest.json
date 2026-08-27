@@ -1,10 +1,14 @@
 {
   "name": "Palette Thief",
   "short_name": "Palette Thief",
+  "description": "Instant UI & Brand Color/CSS Extractor for designers and developers.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
   "icons": [
     {
       "src": "/icon-192.png",

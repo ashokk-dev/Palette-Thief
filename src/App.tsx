@@ -4,14 +4,16 @@
  */
 
 import React, { useState } from 'react';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { Pipette } from 'lucide-react';
 import Uploader from './components/Uploader';
 import CanvasWorkspace from './components/CanvasWorkspace';
 import PaletteDisplay from './components/PaletteDisplay';
 import ExportPanel from './components/ExportPanel';
+import PrivacyPolicy from './components/PrivacyPolicy';
 import { ExtractedColor } from './utils/colorUtils';
 
-export default function App() {
+function Home() {
   const [imageSrc, setImageSrc] = useState<string | null>(null);
   const [colors, setColors] = useState<ExtractedColor[]>([]);
 
@@ -74,7 +76,25 @@ export default function App() {
             )}
           </div>
         )}
+
+        {/* Footer */}
+        <footer className="mt-24 pb-8 text-center border-t border-white/5 pt-8">
+          <Link to="/privacy-policy" className="text-sm text-zinc-500 hover:text-zinc-300 transition-colors">
+            Privacy Policy
+          </Link>
+        </footer>
       </div>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
